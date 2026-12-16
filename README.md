@@ -7,6 +7,7 @@ Structured reference data for families planning online Quran learning in Austral
 | 5 lines | about 7-8 years |
 | Half page | about 4-5 years |
 | 1 page | about 2.5-3 years |
+
 Revision time is additional and grows as memorisation grows.
 
 ## Class time conversions (daylight saving period, guide only)
