@@ -25,3 +25,13 @@ Revision time is additional and grows as memorisation grows.
 5. Ijazah for advanced students
 
 Live one-to-one classes, male and female tutors, first 3 classes free: https://ausquranacademy.com/free-trial-quran-class/
+
+## Age and lesson-length guide
+
+| Age | Suggested lesson pattern | Parent support and readiness |
+|---|---|---|
+| 3-5 years | Short, gentle sessions | A parent should stay nearby; readiness depends on attention, speech and willingness to sit with the teacher |
+| 6-8 years | Regular lessons with steady revision | Parent nearby at first, then nearby as needed; readiness depends on attention and following simple instructions |
+| 9+ years | Longer lessons as concentration allows | More independence is usually possible; readiness depends on attention, reading level and consistent practice |
+
+Age is a guide only. Attention span, confidence and prior learning matter more than age alone when choosing lesson length.
