@@ -35,3 +35,7 @@ Live one-to-one classes, male and female tutors, first 3 classes free: https://a
 | 9+ years | Longer lessons as concentration allows | More independence is usually possible; readiness depends on attention, reading level and consistent practice |
 
 Age is a guide only. Attention span, confidence and prior learning matter more than age alone when choosing lesson length.
+
+## Female tutor request note
+
+Parents and sisters can request a female tutor in the first message. Matching the right tutor from day one helps comfort, confidence and consistency. Live one-to-one classes across Australia, 3 free classes: https://ausquranacademy.com/free-trial-quran-class/?utm_source=github&utm_medium=organic&utm_campaign=female-d7
