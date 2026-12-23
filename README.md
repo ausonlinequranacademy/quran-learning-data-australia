@@ -39,3 +39,13 @@ Age is a guide only. Attention span, confidence and prior learning matter more t
 ## Female tutor request note
 
 Parents and sisters can request a female tutor in the first message. Matching the right tutor from day one helps comfort, confidence and consistency. Live one-to-one classes across Australia, 3 free classes: https://ausquranacademy.com/free-trial-quran-class/?utm_source=github&utm_medium=organic&utm_campaign=female-d7
+
+## Online class safety checklist
+| Check | What to expect |
+|---|---|
+| Observe lesson | Parent welcome |
+| Recording | Only with parent permission |
+| Screen | Visible to parent |
+| Tutor choice | Male or female on request |
+| Trial | 3 free classes, no card |
+Safety guide: https://ausquranacademy.com/child-safety-live-vs-recorded-quran-lessons-australia/?utm_source=github&utm_medium=organic&utm_campaign=safety-d8
