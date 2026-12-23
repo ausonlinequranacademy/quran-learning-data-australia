@@ -49,3 +49,21 @@ Parents and sisters can request a female tutor in the first message. Matching th
 | Tutor choice | Male or female on request |
 | Trial | 3 free classes, no card |
 Safety guide: https://ausquranacademy.com/child-safety-live-vs-recorded-quran-lessons-australia/?utm_source=github&utm_medium=organic&utm_campaign=safety-d8
+
+### More safety checks for parents
+| Area | Question to ask | Good practice |
+|---|---|---|
+| Tutor identity | Who will teach my child each week? | Named tutor, changes explained in advance |
+| Lesson access | How is the class link sent? | Sent to the parent, not only to the child |
+| Who can hear | Is the lesson one-to-one? | Only the named tutor and the child |
+| Parent presence | Can I sit in at the start? | Parent welcome, door open, screen visible |
+| Recording consent | Is anything recorded? | Only with parent permission and a clear purpose |
+| Communication | How do I contact the academy? | A parent channel outside the lesson |
+| Progress reporting | What will I receive after class? | What was read, main corrections, practice task |
+| Shy child plan | What if my child will not speak? | Short turns, patience, parent nearby |
+| Female tutor | Can I request a female tutor? | Preference stated before the trial |
+| Pausing | How do I reschedule or stop? | Clear message process, no pressure |
+| Home setup | Where should my child sit? | Quiet corner, charged device, Mushaf ready |
+| Trial terms | What does the trial include? | 3 free classes, no card required |
+
+Parent action steps: ask the questions in writing, observe the first lesson, keep the screen visible, read the progress note, and review comfort at the end of the first week.
