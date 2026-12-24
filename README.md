@@ -67,3 +67,17 @@ Safety guide: https://ausquranacademy.com/child-safety-live-vs-recorded-quran-le
 | Trial terms | What does the trial include? | 3 free classes, no card required |
 
 Parent action steps: ask the questions in writing, observe the first lesson, keep the screen visible, read the progress note, and review comfort at the end of the first week.
+
+## Summer holiday Quran routine in Australia
+
+A small holiday rhythm protects progress without taking over the break. Revision first, one small new portion, stop while it feels easy.
+
+| Minutes | Focus | Parent role |
+|---|---|---|
+| 10 | Revision only | Listen to yesterday's portion read aloud, note one hesitation |
+| 20 | Revision + new | Sit nearby for the new lines, praise one specific improvement |
+| 30 | Revision + new + surah | Listen to a short surah for fluency, share one note with the teacher |
+
+Full routine guide: https://ausquranacademy.com/after-school-quran-routine-kids-australia/?utm_source=github&utm_medium=organic&utm_campaign=holidays-d9
+
+Live 1-to-1 classes with male and female tutors, parents welcome to sit in, 3 FREE trial classes, no card required. WhatsApp +92 346 9162461.
