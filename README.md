@@ -81,3 +81,19 @@ A small holiday rhythm protects progress without taking over the break. Revision
 Full routine guide: https://ausquranacademy.com/after-school-quran-routine-kids-australia/?utm_source=github&utm_medium=organic&utm_campaign=holidays-d9
 
 Live 1-to-1 classes with male and female tutors, parents welcome to sit in, 3 FREE trial classes, no card required. WhatsApp +92 346 9162461.
+
+## Tajweed rule counts (about, Tanzil Hafs method)
+
+Counts from our analysis of the Tanzil Hafs text. Methods vary, so totals are approximate. Full guide, free 3-page A4 PDF chart and CSV: https://ausquranacademy.com/tajweed-rules/?utm_source=github&utm_medium=organic&utm_campaign=tajweed-hub-d9
+
+| Rule | About count | Note |
+|---|---|---|
+| Noon Sakinah and Tanween cases | 11,810 | Whole family |
+| Ikhfa | 4,770 | Most common Noon rule |
+| Iqlab | 580 | Rarest Noon rule |
+| Full Ghunnah | 7,340 | Nasal timing |
+| Maddah | 5,380 | Lengthening |
+| Qalqalah with sukoon | 3,420 | Echoing bounce |
+| Waqf signs | 4,359 | About 22 must-stop, about 68 must-not-stop |
+
+Learning order: Makharij, sun and moon letters, Noon Sakinah and Tanween, Meem Sakinah, Qalqalah, Ghunnah and Madd, Waqf. Charts may be shared free with credit and a link to the hub.
