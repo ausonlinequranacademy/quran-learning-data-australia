@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ausonlinequranacademy.github.io/quran-learning-data-australia/sitemap.xml
