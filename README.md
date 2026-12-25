@@ -97,3 +97,30 @@ Counts from our analysis of the Tanzil Hafs text. Methods vary, so totals are ap
 | Waqf signs | 4,359 | About 22 must-stop, about 68 must-not-stop |
 
 Learning order: Makharij, sun and moon letters, Noon Sakinah and Tanween, Meem Sakinah, Qalqalah, Ghunnah and Madd, Waqf. Charts may be shared free with credit and a link to the hub.
+
+## Noorani Qaida stages checklist in Australia
+
+| Stage | Skill | Ready sign |
+| --- | --- | --- |
+| Single letters | Recognise and sound each Arabic letter | Says each letter sound correctly without prompting |
+| Joined letters | Read letters in joined forms | Reads a joined word without naming each letter first |
+| Short vowels | Fatha, damma and kasra sounds | Reads vowelled words without guessing the vowel |
+| Tanween | Double vowel endings | Hears and says the ending sound correctly |
+| Sukoon | Letter with no vowel sound | Stops cleanly on the letter, adds no vowel |
+| Shaddah | Doubled letter, held and pressed | Holds the letter for its full weight |
+| Long vowels | Madd stretches | Holds each stretch for the right count |
+| Short surahs | Read complete short surahs line by line | Reads a new line slowly without guessing |
+
+## Sabaq sabqi manzil weekly log
+
+| Day | Sabaq new portion | Sabqi last 7 days | Manzil older cycle | Checked |
+| --- | --- | --- | --- | --- |
+| Monday |  |  |  |  |
+| Tuesday |  |  |  |  |
+| Wednesday |  |  |  |  |
+| Thursday |  |  |  |  |
+| Friday |  |  |  |  |
+| Saturday |  |  |  |  |
+| Sunday |  |  |  |  |
+
+Tajweed rules hub and free PDF chart https://ausquranacademy.com/tajweed-rules/?utm_source=github&utm_medium=organic&utm_campaign=tajweed-hub-d10 and Qaida guide https://ausquranacademy.com/what-age-start-noorani-qaida-how-long/?utm_source=github&utm_medium=organic&utm_campaign=qaida-time-d10
