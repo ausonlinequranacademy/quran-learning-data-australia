@@ -124,3 +124,38 @@ Learning order: Makharij, sun and moon letters, Noon Sakinah and Tanween, Meem S
 | Sunday |  |  |  |  |
 
 Tajweed rules hub and free PDF chart https://ausquranacademy.com/tajweed-rules/?utm_source=github&utm_medium=organic&utm_campaign=tajweed-hub-d10 and Qaida guide https://ausquranacademy.com/what-age-start-noorani-qaida-how-long/?utm_source=github&utm_medium=organic&utm_campaign=qaida-time-d10
+
+## New Muslim and Tajweed Beginner Checklists for Australia
+
+This section is a plain checklist for adult beginners who want a calm order for the first month. It is data and routine guidance, not a promise of a finish date. Learners move at different speeds, and a teacher should hear the reading before new material is added.
+
+### New Muslim first 30 days checklist
+
+| Days | Focus | Daily practice | Check before moving on |
+|---|---|---|---|
+| 1 to 7 | Arabic letter shapes and sounds | 10 minutes of letter recognition | Can name letters without guessing most of the time |
+| 8 to 14 | Joining sounds and short reading | 10 minutes of slow combinations | Can read short joined sounds without rushing |
+| 15 to 21 | Al-Fatiha line by line | 10 to 15 minutes of slow repeat | Can read each line with teacher correction |
+| 22 to 30 | Meaning plus accuracy | Read, then say the meaning in plain English | Can explain the meaning and keep key sounds steady |
+
+First steps for reverts and new Muslims: https://ausquranacademy.com/quran-classes-for-reverts-australia/?utm_source=github&utm_medium=referral&utm_campaign=new_muslim_d11
+
+### Tajweed beginner order
+
+| Order | Learn this | Why it comes here | Practice note |
+|---|---|---|---|
+| 1 | Letter sounds from the correct place | Clear letters prevent later guessing | Slow repeat with a teacher listening |
+| 2 | One Al-Fatiha sound at a time | Small fixes build hearing | Practise iyyaka, an'amta and maaliki in transliteration |
+| 3 | Long and short vowel length | Length can change the word | Keep maaliki long, do not clip the aa |
+| 4 | Stopping places | A clean stop protects meaning | Pause where the teacher marks the stop |
+| 5 | Rule names by family | Names make sense after sounds are heard | Use the hub map after basic sounds feel steady |
+
+Beginner guide: https://ausquranacademy.com/how-to-start-learning-tajweed-beginner/?utm_source=github&utm_medium=referral&utm_campaign=tajweed_beginner_d11
+
+Tajweed rules hub: https://ausquranacademy.com/tajweed-rules/?utm_source=github&utm_medium=referral&utm_campaign=tajweed_beginner_d11
+
+Notes:
+- Private one-to-one lessons are available with male and female tutors.
+- Aus Online Quran Academy serves families across Australia online.
+- Founder Shaykh Ahmed Hassan holds Ijazah in Hafs.
+- New students can start with 3 free classes and no card.
