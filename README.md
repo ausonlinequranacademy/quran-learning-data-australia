@@ -159,3 +159,56 @@ Notes:
 - Aus Online Quran Academy serves families across Australia online.
 - Founder Shaykh Ahmed Hassan holds Ijazah in Hafs.
 - New students can start with 3 free classes and no card.
+## Adult Beginner Quran First Four Weeks and Child Readiness by Age in Australia
+
+Data notes for adults starting with no Arabic and for parents judging child readiness. Adult lessons are private and one-to-one, with a male or female tutor as preferred, and 10 to 15 minutes of daily practice between lessons.
+
+### Adult beginner first four weeks
+
+| Week | Focus | Daily practice | Privacy note |
+| --- | --- | --- | --- |
+| 1 | Letter shapes and sounds, no Arabic assumed | 10 to 15 minutes of letter recognition | One-to-one, nobody listening in |
+| 2 | Joining letters, short vowelled words | 10 to 15 minutes of slow reading aloud | Correction without judgement |
+| 3 | Short lines and Al-Fatiha line by line | 10 to 15 minutes, one sound fixed at a time | Male or female tutor by choice |
+| 4 | Steadier reading, revision, next goal agreed | 10 to 15 minutes of revision | Pace set by the learner |
+
+### Plan data (AUD, monthly)
+
+| Plan | Price | Days per week | Lessons per month | Lesson length |
+| --- | --- | --- | --- | --- |
+| Starter | A$39 | 2 | 8 | 30 minutes |
+| Standard | A$49 | 3 | 12 | 30 minutes |
+| Progress | A$59 | 4 | 16 | 30 minutes |
+| Intensive | A$69 | 5 | 20 | 30 minutes |
+| Hifz | A$138 | 5 | 20 | 60 minutes |
+
+### Child readiness by age
+
+| Age | Typical path | Parent role | Readiness sign |
+| --- | --- | --- | --- |
+| 3 to 4 | Very short sessions, letter sounds and listening | Sit in on every lesson | Sits briefly, listens, repeats sounds happily |
+| 5 to 7 | Noorani Qaida, about 5 to 7 months, then short surahs | Sit in at the start, keep practice short | Recognises letters, keeps a routine |
+| 8 to 12 | Quran reading with Tajweed correction | Check in regularly | Reads joined words, concentrates 30 minutes |
+| 13 to 17 | Reading, Tajweed or Hifz around school | Agree goals and schedule | Independent practice between lessons |
+
+### Child data notes
+
+| Item | Data |
+| --- | --- |
+| Age range covered | 3 to 17 years |
+| Lessons per week | 2 to 5, depending on age and goal |
+| Qaida duration | About 5 to 7 months for many children aged 5 to 7 |
+| Tutor choice | Male or female tutor on request |
+| Not ready yet | Waiting a few months is valid; a trial shows readiness honestly |
+| Parent sitting in | Welcome at any age, especially at the start |
+
+### Source links
+
+- Adult classes: https://ausquranacademy.com/quran-classes-for-adults-australia/?utm_source=github&utm_medium=referral&utm_campaign=adult-start-d12
+- Fees: https://ausquranacademy.com/quran-classes-fees-australia/?utm_source=github&utm_medium=referral&utm_campaign=adult-start-d12
+- Age guide: https://ausquranacademy.com/what-age-start-noorani-qaida-how-long/?utm_source=github&utm_medium=referral&utm_campaign=age-d12
+- Free trial: https://ausquranacademy.com/free-trial-quran-class/?utm_source=github&utm_medium=referral&utm_campaign=trial-d12
+- Mataroa Day Eleven notes: https://ausonlinequranacademy.mataroa.blog/blog/online-quran-classes-in-australia-day-eleven-notes-new-muslim-and-tajweed-beginner-questions/
+- Mataroa Day Twelve notes: https://ausonlinequranacademy.mataroa.blog/blog/online-quran-classes-in-australia-day-twelve-notes-adult-first-weeks-and-child-readiness-questions/
+- Bear Tajweed correction notes: https://ausonlinequranacademy.bearblog.dev/tajweed-correction-in-australia-the-order-beginners-should-fix-sounds/
+- WhatsApp: +92 346 9162461
