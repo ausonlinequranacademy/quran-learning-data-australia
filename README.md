@@ -245,3 +245,41 @@ This repository is maintained by Aus Online Quran Academy, which serves families
 
 - Free trial: https://ausquranacademy.com/free-trial-quran-class/?utm_source=github&utm_medium=referral&utm_campaign=choose-d13
 - WhatsApp: +92 346 9162461
+
+## Hifz pace and working adult routine in Australia
+
+How long does it take to memorise the Quran in Australia? For most students who learn steadily with a teacher, full Hifz takes about 2 to 5 years. The finish date is set by three ordinary things: the daily new portion, the number of days kept each week, and whether revision is protected when life gets busy. Anyone who gives an exact finish date before hearing you recite is selling, not estimating.
+
+### Pace by daily portion
+
+The Quran in the common Madani Mushaf runs to 604 pages. Counting new memorisation only, on a seven-day week:
+
+| Daily new portion | New work for the whole Quran | Typical for |
+| --- | --- | --- |
+| 2 pages a day | About 10 months | Full-time students |
+| 1 page a day | About 20 months | Teens and dedicated adults |
+| Half a page a day | About 3 to 4 years | School-age children |
+| 5 lines a day | About 5 years | Young children, busy adults |
+
+Revision-only days, school holidays, illness and rebuilding a weak portion all add time to those figures. A half-page student learning five days a week should not be quoted the seven-day figure.
+
+### Revision decides the finish date
+
+Hifz is two jobs at once: memorising new verses, and keeping old verses fresh. Each lesson therefore hears manzil (older memorisation on a rolling cycle) and sabqi (the last seven days of work) before sabaq (the new portion). If revision slips, new work pauses and the weak part is rebuilt first. That pause protects the total time far better than adding pages on top of shaky revision.
+
+### A working adult routine
+
+- **Before work:** 20 to 30 quiet minutes for the new portion, while the mind is fresh. Five lines memorised properly beat a page skimmed at midnight.
+- **During the day:** listening to the recent portion on repeat while commuting or walking. Listening supports memory; it does not replace reciting aloud to a teacher.
+- **In the evening:** sabqi and a slice of manzil recited aloud, ideally used in prayer.
+- **Each week:** at least one teacher-checked slot. Part-time Hifz on 2 to 3 days a week is possible for working adults; the honest trade-off is a longer total time and a tighter revision cycle.
+
+Set the portion from evidence, not ambition: a portion you can hold on a bad week, held for a year, finishes the Quran. A heroic portion abandoned in March does not.
+
+### Disclosure and Hifz details
+
+This repository is maintained by Aus Online Quran Academy, which serves families across Australia. The online Hifz programme is live and one-to-one for children and adults, with male and female tutors, sabaq, sabqi and manzil every lesson, lesson recordings and a monthly written report. Full Hifz is $138 a month (AUD) for 20 one-hour lessons, 5 days a week, led by founder Shaykh Ahmed Hassan, who holds an Ijazah in Hafs 'an Asim. Start with 3 free Hifz classes, no card required: class one checks your level, class two is a first sabaq, and class three sets your portion and a time estimate from your own recitation.
+
+- Hifz programme: https://ausquranacademy.com/online-hifz-program-australia/?utm_source=github&utm_medium=referral&utm_campaign=hifz-time-d14
+- Day Fourteen notes: https://ausonlinequranacademy.mataroa.blog/blog/how-long-does-it-take-to-memorise-the-quran-in-australia-day-fourteen-notes-on-pace-and-revision/
+- WhatsApp: +92 346 9162461
