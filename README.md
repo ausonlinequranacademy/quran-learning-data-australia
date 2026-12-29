@@ -212,3 +212,36 @@ Data notes for adults starting with no Arabic and for parents judging child read
 - Mataroa Day Twelve notes: https://ausonlinequranacademy.mataroa.blog/blog/online-quran-classes-in-australia-day-twelve-notes-adult-first-weeks-and-child-readiness-questions/
 - Bear Tajweed correction notes: https://ausonlinequranacademy.bearblog.dev/tajweed-correction-in-australia-the-order-beginners-should-fix-sounds/
 - WhatsApp: +92 346 9162461
+
+## Trial lesson scorecard for parents in Australia
+
+Use this scorecard to compare trial lessons on evidence, not first impressions. Score each row 0, 1 or 2 during or straight after the lesson, and write down what you actually saw and heard. A friendly tutor can still give a weak lesson; the rows below are the points a parent can observe from the screen.
+
+| What to watch | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| Level check | Every child starts on page one | A general idea of the level | Exact gaps named: letters, joining, short and long vowels, fluency |
+| Correction | Nothing corrected, or every word corrected | Several corrections, loosely finished | One clear sound modelled slowly, copied, then used back in the line |
+| Repeat alone | Only the tutor reads | Child repeats with help or prompting | Child repeats the word or line unaided |
+| Homework | None set, or “revise everything” | A task that is hard for a parent to check | One named daily task, such as five lines twice a day, easy to check |
+| Plan and price | Vague promises | A plan, but unclear timeframe or price | Level, next step, time estimate and exact AUD price, in writing |
+
+### Reading the total
+
+- **0–4:** Keep looking. Too much was assumed, corrected badly, or left vague.
+- **5–7:** Ask direct questions before deciding. The gaps in the score are the questions to ask.
+- **8–10:** A strong trial. The tutor listened, corrected well, checked unaided repetition, set checkable homework and gave a clear plan.
+
+### Questions to ask in class one
+
+- How many lessons a week do you recommend for my child, and why?
+- Who will the regular tutor be, and what happens if that tutor is away?
+- Can a parent sit in on lessons?
+- What are the tutor's credentials, and what evidence can you show?
+- How will progress be reported to us, and how often?
+
+### Disclosure and trial details
+
+This repository is maintained by Aus Online Quran Academy, which serves families across Australia. The academy's founder, Shaykh Ahmed Hassan, holds an Ijazah in Hafs ‘an Asim. The trial is 3 free classes of 30 minutes each, live and one-to-one, with no card required; a parent can sit in, and you can choose a male or female tutor.
+
+- Free trial: https://ausquranacademy.com/free-trial-quran-class/?utm_source=github&utm_medium=referral&utm_campaign=choose-d13
+- WhatsApp: +92 346 9162461
