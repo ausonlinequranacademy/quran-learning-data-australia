@@ -283,3 +283,55 @@ This repository is maintained by Aus Online Quran Academy, which serves families
 - Hifz programme: https://ausquranacademy.com/online-hifz-program-australia/?utm_source=github&utm_medium=referral&utm_campaign=hifz-time-d14
 - Day Fourteen notes: https://ausonlinequranacademy.mataroa.blog/blog/how-long-does-it-take-to-memorise-the-quran-in-australia-day-fourteen-notes-on-pace-and-revision/
 - WhatsApp: +92 346 9162461
+
+## Day 15: New Muslim First 30 Days and Female Tutor Trial Checks in Australia
+
+Order beats intensity for a new Muslim learning Quran in Australia. Meaning should begin on day one in small amounts, alongside letters and sounds, so reading and understanding grow together without overwhelming the first month.
+
+![New Muslim how to learn Quran in Australia first 30 days: week 1 letters and sounds, week 2 joining letters, week 3 Al-Fatiha with meaning, week 4 short surahs](https://ausonlinequranacademy.wordpress.com/wp-content/uploads/2026/12/new-muslim-first-30-days.jpg)
+
+### First 30 days checklist
+
+- [ ] Week 1: letters, sounds and letter forms inside words
+- [ ] Week 2: joining letters with short vowel marks
+- [ ] Week 3: Al-Fatiha line by line, with meaning
+- [ ] Week 4: short surahs for prayer, revision before new lines
+- [ ] Practice ten to fifteen minutes on most days
+- [ ] Keep a notebook with one line, its meaning and one sound to fix
+
+| Week | Focus | Sign of progress |
+| --- | --- | --- |
+| 1 | Letters and sounds | Letters recognised inside words |
+| 2 | Joining and short vowels | Words read without guessing |
+| 3 | Al-Fatiha with meaning | Lines understood in prayer |
+| 4 | Short surahs and revision | Recitation steady in prayer |
+
+### Five checks for a female tutor trial lesson
+
+- [ ] Correction: one sound modelled, repeated and improved
+- [ ] Continuity: the same female tutor every week, same gender backup on request
+- [ ] Privacy: private one-to-one lesson, parent may sit in
+- [ ] Recording: consent only, private link, deleted after 30 days
+- [ ] Communication: two-line WhatsApp note within one hour, monthly report
+
+![Five checks for a female Quran teacher online in Australia: correction style, same tutor weekly, privacy first, female tutor from class one and a clear next step](https://ausonlinequranacademy.wordpress.com/wp-content/uploads/2026/12/female-tutor-trial-checks.jpg)
+
+### Frequently asked questions
+
+**Do I need Arabic before reading?** No. Letters and sounds first, meaning in small amounts from day one.
+
+**How much practice each day?** Ten to fifteen minutes on most days in the first month.
+
+**Why Al-Fatiha in week three?** Letters and joining come first, then its lines with meaning.
+
+**Can I choose a female tutor from the first free class?** Yes, at no extra cost, and the same tutor continues weekly.
+
+**How do the free classes work?** Three free classes of 30 minutes, no card required: level check and real lesson, a second lesson, then plan and price confirmed in Australian dollars.
+
+### Disclosure and details
+
+This repository is maintained by Aus Online Quran Academy, which serves families across Australia online. Lessons are live and private one-to-one by Zoom or Google Meet, flexible across Australian time zones, with male or female tutor from the first free class.
+
+- New Muslim classes: https://ausquranacademy.com/quran-classes-for-reverts-australia/
+- Female Quran teacher: https://ausquranacademy.com/female-quran-teacher-online-australia/
+- WhatsApp: +92 346 9162461
