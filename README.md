@@ -335,3 +335,32 @@ This repository is maintained by Aus Online Quran Academy, which serves families
 - New Muslim classes: https://ausquranacademy.com/quran-classes-for-reverts-australia/
 - Female Quran teacher: https://ausquranacademy.com/female-quran-teacher-online-australia/
 - WhatsApp: +92 346 9162461
+
+## Day 16: adult milestones and Qaida timing (31 December 2026)
+
+### Adult beginner milestones
+
+| Stage | Milestone | Planning range |
+| --- | --- | --- |
+| Letters | Every letter named and sounded in isolated and joined forms, no chart | Opening weeks |
+| Words | Joined words decoded without guessing, through the 16 Noorani Qaida lessons | About 3 to 4 months |
+| Verses | Short Juz Amma surahs read slowly with self-correction | Several months |
+| Tajweed | Core rules applied while reading: silent noon/tanween about 11,810 occurrences, ghunnah about 7,340, maddah about 5,380, qalqalah about 3,420 (rounded counts) | Core rules about 5 to 7 months at 3 lessons a week |
+
+Adult classes: https://ausquranacademy.com/quran-classes-for-adults-australia/?utm_source=github&utm_medium=referral&utm_campaign=adult-start-d16
+
+### Noorani Qaida completion by lesson frequency, ages 5 to 8
+
+| Lessons a week | Planning range |
+| --- | --- |
+| 2 | About 8 to 11 months (estimate) |
+| 3 | About 5 to 7 months |
+| 4 to 5 | About 3 to 4 months |
+
+Practice 10 to 15 minutes on most days. Finish signs parents can hear: letters instant in joined forms, words decoded not guessed, vowel marks obeyed, and self-correction during short lines.
+
+Qaida timing guide: https://ausquranacademy.com/what-age-start-noorani-qaida-how-long/?utm_source=github&utm_campaign=qaida-time-d16
+
+Fees: $39 for 8 lessons, $49 for 12, $59 for 16, $69 for 20 monthly; Hifz $138 monthly; sibling discounts 20 per cent second child, 30 per cent third; 3 free trial lessons, no card required. WhatsApp +92 346 9162461.
+
+Disclosure: Aus Online Quran Academy serves students in Australia online only. The founder holds an Ijazah in the Hafs narration.
