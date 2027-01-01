@@ -364,3 +364,55 @@ Qaida timing guide: https://ausquranacademy.com/what-age-start-noorani-qaida-how
 Fees: $39 for 8 lessons, $49 for 12, $59 for 16, $69 for 20 monthly; Hifz $138 monthly; sibling discounts 20 per cent second child, 30 per cent third; 3 free trial lessons, no card required. WhatsApp +92 346 9162461.
 
 Disclosure: Aus Online Quran Academy serves students in Australia online only. The founder holds an Ijazah in the Hafs narration.
+
+## Day 17: Ramadan completion arithmetic and summer holiday routine data (1 January 2027)
+
+This section records the planning numbers behind two January questions in Australia: how an adult finishes the Quran in Ramadan, and how a child keeps reading through the summer holidays without losing the term's progress. The figures are planning guides, not promises. Reading speed, Arabic fluency, work hours, school timetables and family routines all move the real numbers, so treat every table below as a starting point to adjust after the first honest week of practice.
+
+### Ramadan completion: the base arithmetic
+
+The common Madani mushaf contains 604 pages. A 30-day Ramadan therefore requires a little over 20 pages a day, and a 29-day Ramadan requires a little under 21 pages a day. Splitting the daily total across the five prayers gives the figure most planners use: about four pages after each prayer. That split matters because it attaches reading to five moments that already structure the day, instead of asking for one long sitting that competes with work, iftar preparation and Taraweeh.
+
+| Ramadan length | Pages per day | Pages after each prayer | Notes |
+|---|---|---|---|
+| 30 days | 20.1 | about 4 | The standard plan most people quote |
+| 29 days | 20.8 | about 4, plus a small buffer | Build the buffer in from day one |
+| 30 days, half completion | about 10 | about 2 | A sound target for slower readers |
+| 30 days, one juz a day | about 20 | about 4 | Juz boundaries and page counts roughly align |
+
+Ramadan is expected to begin around 8 February 2027 in Australia, subject to the official moon sighting announcement, so the start date should always be written as expected, never fixed. January is therefore the planning month: the month to measure your real reading speed over four pages, decide whether 20 pages a day is honest, and move sessions around Term 1 school and work commitments before fasting begins.
+
+### Reading speed changes the plan, not the goal
+
+Four pages take very different amounts of time depending on fluency. A confident reader may finish four pages in eight to twelve minutes. A reader still sounding out words may need twenty-five minutes or more, which turns 20 pages into a two-hour daily commitment that few working adults can sustain for a month. Measuring four pages once, with a timer, in January is the single most useful data point in this whole section. If the honest total does not fit the day, the correct response is to change the target, for example half the Quran read carefully, or the full Quran read with a teacher correcting pronunciation, rather than to plan a pace that collapses in week two.
+
+| Reader profile | Four pages, guide time | Twenty pages, guide time | Suggested target |
+|---|---|---|---|
+| Fluent, regular reader | 8-12 minutes | 40-60 minutes | Full completion, four after each prayer |
+| Steady but slow | 15-20 minutes | 75-100 minutes | Full completion with morning weighting |
+| Still building fluency | 25+ minutes | 2+ hours | Half completion, or teacher-supported reading |
+| Beginner, letters stage | Not yet page-based | Not yet page-based | Short surahs and Qaida progress instead |
+
+### Children: the holiday routine data
+
+Children run on a different track. The holiday target that protects progress is ten to fifteen minutes on most days, with one short surah a week as the memorisation goal for many primary-age children. Frequency protects fluency better than length: five short sessions hold reading skill more reliably than one long weekend session, because decoding speed fades first, confidence second, and letter knowledge last. Parents watching in January should track three signs: how easily a session starts, whether pages from last term still sound familiar after a short warm-up, and whether a correction can be heard and repeated without the child shutting down.
+
+| Holiday element | Guide figure | Why it works |
+|---|---|---|
+| Session length | 10-15 minutes | Short enough to survive summer days |
+| Frequency | Most days, about 5 a week | Protects fluency and confidence |
+| Memorisation | One short surah a week | Accuracy over volume |
+| Revision share | About half of each session | Old pages stay familiar |
+| Anchor time | After breakfast or after Maghrib | Attached to an existing routine |
+
+### Fees, trials and how classes run
+
+Aus Online Quran Academy teaches live one-to-one online only, for students across Australia, with male and female tutors. Regular plans run from AUD 39 to AUD 69 per month depending on lessons per week, and the Hifz programme is AUD 138 per month. Siblings receive a 20% discount for the second child and 30% for the third. New students start with three free trial classes, no card required, and enrolment is arranged over WhatsApp. Adults planning a Ramadan completion can use lessons for tajweed correction alongside daily pages; children can keep the surah-a-week holiday track with a teacher rather than relying on a tired parent late in the evening.
+
+### Source links
+
+- Adult classes: https://ausquranacademy.com/quran-classes-for-adults-australia/
+- Kids classes: https://ausquranacademy.com/quran-classes-for-kids-australia/
+- WhatsApp: +92 346 9162461
+
+Disclosure: this repository is maintained by Aus Online Quran Academy, which serves students in Australia online only. Ramadan dates remain subject to moon sighting, and all pace figures above are guides to be adjusted to the reader.
