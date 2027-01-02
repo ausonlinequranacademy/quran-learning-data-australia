@@ -416,3 +416,16 @@ Aus Online Quran Academy teaches live one-to-one online only, for students acros
 - WhatsApp: +92 346 9162461
 
 Disclosure: this repository is maintained by Aus Online Quran Academy, which serves students in Australia online only. Ramadan dates remain subject to moon sighting, and all pace figures above are guides to be adjusted to the reader.
+
+## Day 18 notes: age readiness
+
+Readiness signs matter more than birthdays. Attention for about ten minutes, clear speech sounds, recognising letter shapes and wanting to copy are the practical markers parents can observe at home.
+
+| Age range | Focus | Typical session |
+|---|---|---|
+| 3-5 | Listening, letter sounds, love of the Quran | 5-10 minutes |
+| 4-7 | Noorani Qaida readiness, joining letters | 10-15 minutes |
+| 7-12 | Reading the mushaf, Tajweed rules, meaning | 15-30 minutes |
+| 8-17 | Focus, accuracy and independent revision | 20-40 minutes |
+
+Notes: a typical Qaida has about 16 lessons. At three lessons a week, many children aged 5-8 finish in roughly 5-7 months with 10-15 minutes of practice on other days. Teens starting late need dignity and privacy, and progress should be measured against their own previous month.
